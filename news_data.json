@@ -1,39 +1,319 @@
 [
     {
-        "title": "[오늘의 국회일정] (4일, 금)",
-        "description": "저작물의 저작권 인정 기준과 입법 과제 (국회 의원회관 제3간담회의실) 14:00 장철민 의원실 등, 공공기관 자회사 통합의 쟁점과 대안 (국회 의원회관 제2세미나실) 14:00 서영석 의원실 등, 당뇨병 혁신신약의... ",
-        "link": "http://www.queen.co.kr/news/articleView.html?idxno=467379",
-        "pubDate": "Fri, 04 Dec 2026 07:10:00 +0900",
-        "similar_count": 4,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "[토큰증권, 반쪽 출발④] 혁신의 판 깔아도…갈 길 먼 ‘시장 안착’",
-        "description": "부동산이나 음악저작권 등을 기초로 한 비금전신탁 수익증권을 일반적으로 발행하려면 자본시장법 개정이 필요하다. 공유형 투자계약증권 역시 블록체인에서 증권의 주인을 바꾸더라도 실제 기초자산의 권리까지 함께... ",
-        "link": "https://n.news.naver.com/mnews/article/119/0003162755?sid=101",
-        "pubDate": "Fri, 04 Dec 2026 07:08:00 +0900",
+        "title": "[칼럼] 법고창신(法古創新)의 필묵, 솔뫼에서 세계 청년의 손끝으로",
+        "description": "당진시와 문화계는 기존 서체의 지원 범위와 저작권을 면밀히 검토해 현대적 문자디자인과 다국어 타이포그래피로 영역을 넓혀야 한다. 라틴어와 한문으로 서한을 남기고 프랑스어를 구사했던 청년 김대건의 개척정신을... ",
+        "link": "https://www.idjnews.kr/news/articleView.html?idxno=304459",
+        "pubDate": "Fri, 04 Dec 2026 18:56:00 +0900",
         "similar_count": 0,
         "content_check": "검토불필요",
         "is_copyright_topic": true,
         "keyword_mentions": null
     },
     {
-        "title": "[김민서의 AI가-중계] AI도 ‘인기가요’ 1위…그런데 트로피는 누가 받...",
-        "description": "이미 한국음악저작권협회도 지난 8월 AI 활용 음악 등록 기준을 만들었습니다. 인간이 실질적으로 창작하고 AI를 보조도구로 활용한 음악은 등록할 수 있지만, AI가 전부 만든 음악은 등록할 수 없도록 했습니다. 결국... ",
-        "link": "https://www.mediapen.com/news/view/1142156",
-        "pubDate": "Fri, 04 Dec 2026 07:06:00 +0900",
+        "title": "유럽 13개국 \"AI기업이 창작자에 보상토록 EU 저작권법 손봐야\"",
+        "description": "EU는 2024년 AI 시스템이 저작권법을 준수하도록 하는 내용을 담은 선구적인 AI 관련 법안을 채택한 바 있지만... 기술업계는 저작권이 있는 자료에 대한 접근을 제한하면 유럽이 AI 경쟁에서 미국, 중국에 더욱 뒤처질 수... ",
+        "link": "https://n.news.naver.com/mnews/article/001/0016481702?sid=104",
+        "pubDate": "Fri, 04 Dec 2026 18:53:00 +0900",
         "similar_count": 0,
         "content_check": "검토불필요",
         "is_copyright_topic": true,
         "keyword_mentions": null
     },
     {
-        "title": "문훈숙 \"'호두까기인형', 40년전엔 굉장한 도전…지금은 고마워\"",
-        "description": "저작권 개념 확립, 무대 미술 상향 평준화, 연습 시스템 정착 등에 발레단이 기여했다는 것이다. 그는 \"올해 서울 강서구 마곡동으로 발레단이 이사하면서 다시 젊게 시작할 수 있는 에너지가 생긴 것 같다\"며 \"40살이... ",
-        "link": "https://n.news.naver.com/mnews/article/001/0016480090?sid=103",
-        "pubDate": "Fri, 04 Dec 2026 07:05:00 +0900",
+        "title": "AI로 불러본 '음악 저작권' 문제...\"작곡 30년 모욕하는 3분\"",
+        "description": "최혁진 무소속 의원 주최로 열린 'AI 활용 저작물의 저작권 인정 기준과 입법 과제' 토론회에서는 △AI 저작물의 저작권 인정 기준 △AI 창작적 기여의 입증 방법 △창작자 보호를 위한 입법 방향 등이 논의됐다. 창작자... ",
+        "link": "https://n.news.naver.com/mnews/article/008/0005451032?sid=100",
+        "pubDate": "Fri, 04 Dec 2026 18:45:00 +0900",
+        "similar_count": 0,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "노싱킹, CES 2027서 척추 영상 분석 AI 'ANOTHEN XR·MR' 공개… 해외 병원...",
+        "description": "노싱킹은 지에스메디컬과 환자 맞춤형 인공디스크 설계 플랫폼 'ANOTHEN Implant'를 공동 개발하고 있으며, 국내 특허 6건(등록 2건 포함), 미국 특허출원 2건, SW 저작권 2건을 보유하고 있다. 전시 기간에는... ",
+        "link": "https://kr.aving.net/news/articleView.html?idxno=1817727",
+        "pubDate": "Fri, 04 Dec 2026 18:32:00 +0900",
+        "similar_count": 0,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "음저협, 국회서 '머무르법' 토론회…AI 저작권 기준 구체화",
+        "description": "한국음악저작권협회(회장 이시하, 이하 음저협)가 인공지능(AI) 활용 음악의 저작권 기준을 세우는 이른바 '머무르법' 국회 토론회를 통해 입법 논의를 구체화하고 있다. 4일 음저협은 서울 여의도 국회의원회관에서 열린... ",
+        "link": "https://www.nc.press/news/articleView.html?idxno=632663",
+        "pubDate": "Fri, 04 Dec 2026 18:32:00 +0900",
+        "similar_count": 0,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "\"끝까지 버티려 했는데\"…'45세' 女배우, 병원서 수액 맞는 근황 '씁쓸'...",
+        "description": "오빠들'에 출연했으며, 올해 KBS 드라마 '그래, 이혼하자'에서 송아리 역을 맡아 시청자들과 만났다. 영화로는 '2424', '런 투 유', '낭만자객', '첼로-홍미주 일가 살인사건', '사랑에도 저작권이 있나요?' 등에 참여했다.",
+        "link": "https://m.entertain.naver.com/article/445/0000495959",
+        "pubDate": "Fri, 04 Dec 2026 18:26:00 +0900",
+        "similar_count": 0,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "음저협 이시하 회장 \"AI가 창작 방식 바꿔도 권리 가벼워져선 안 돼\"",
+        "description": "사단법인 한국음악저작권협회(음저협) 이시하 회장이 인공지능(AI) 활용 음악의 저작권 인정 기준 마련을 위한 입법 논의에 나섰다. 이 회장은 4일 오후 서울 여의도 국회의원회관 제3간담회의실에서 열린 'AI 활용... ",
+        "link": "https://m.entertain.naver.com/article/003/0014364826",
+        "pubDate": "Fri, 04 Dec 2026 18:15:00 +0900",
+        "similar_count": 0,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "\"꿈꾸던 어른이 되었나요?\"…'머무르법' 입법 추진된다",
+        "description": "어릴 적 몰랐던 고민들이…\" &lt;머무르&gt; 인공지능(AI) 활용 저작물의 저작권 인정 기준을 명확히 하는 저작권법 개정안, 이른바 '머무르법'의 입법이 추진된다. 생성형 인공지능(AI)을 활용해 만든 머무르의 '꿈꾸던 어른이... ",
+        "link": "https://n.news.naver.com/mnews/article/215/0001275062?sid=101",
+        "pubDate": "Fri, 04 Dec 2026 18:06:00 +0900",
+        "similar_count": 1,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "KICJ 국제포럼 AI시대 거버넌스 사법정의 국제 대응협력 모색",
+        "description": "AI 생성물의 저작권, 인격권 침해, 플랫폼의 법적 책임 및 AI 환각 관련 판례를 중심으로 AI 활용에 따른 법적 쟁점을 분석했다. ◇제2세션 주제: AI 사법정의(AI Justice) 제2세션은 정영진 인하대학교 법학전문대학원... ",
+        "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085611",
+        "pubDate": "Fri, 04 Dec 2026 17:18:00 +0900",
+        "similar_count": 0,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "\"남경주 탄원, 철회하겠다\"... 고개 숙인 배우들이 살펴야 할 것",
+        "description": "보도에 따르면 저작권 등록부상 저작자는 여전히 윤수일입니다. A씨에게 이전된 것은 저작물 이용에 따른 경제적 권리인 저작재산권입니다. 이같은 상황에 윤수일은 법률대리인을 통해 \"부당한 부분이 있어서 소송을... ",
+        "link": "https://n.news.naver.com/mnews/article/047/0002538407?sid=103",
+        "pubDate": "Fri, 04 Dec 2026 17:11:00 +0900",
+        "similar_count": 0,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "한 달째 장례 못 치른 청소노동자, 분향소 앞을 막아선 청주시",
+        "description": "서울 시내버스 노동자들의 통상임금 소송 첫 1심에서 법원은 121억여 원 지급을 명하면서도 시간당... 인용한 글 등의 저작권은 각 매체와 작성자에게 있습니다. 굵은 글씨의 제목을 누르면 원문으로 이동합니다.... ",
+        "link": "https://newscham.net/130264/",
+        "pubDate": "Fri, 04 Dec 2026 16:56:00 +0900",
+        "similar_count": 0,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "신민아·이종석 ‘재혼황후’ 또 웹하드에 뚫렸다···“4편에 800포인...",
+        "description": "보호원이 지난달 펴낸 ‘2026년 3분기 온라인 저작권 침해 분석보고서’에도 이 작품이 나온다. 7~9월 웹하드에서 불법 유통된 국내 드라마 가운데 ‘메이드 인 코리아’가 7775건으로 가장 많았다. 2위는 3643건의... ",
+        "link": "https://m.entertain.naver.com/article/144/0001153329",
+        "pubDate": "Fri, 04 Dec 2026 16:49:00 +0900",
+        "similar_count": 0,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "유니온콘텐츠, '대한민국 저작권 보호 대상' 한국저작권보호원장 표창 ...",
+        "description": "회사 측에 따르면, 이번 수상은 인공지능(AI) 기반 저작권 침해 탐지 기술 개발과 국내외 K-콘텐츠 불법 유통 대응을 통해 창작자의 권익을 보호하고 건전한 콘텐츠 유통 환경 조성에 기여한 공로를 인정받은 결과다.... ",
+        "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251108",
+        "pubDate": "Fri, 04 Dec 2026 16:48:00 +0900",
+        "similar_count": 2,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "AI 활용한 형사재판, 최종 판단은 인간에게…국내외 법률 전문가 사법제...",
+        "description": "장지화 김·장 법률사무소 외국변호사는 중국의 주요 판례를 토대로 AI 생성물의 저작권과 인격권 침해, 플랫폼의 법적 책임, AI 환각 현상에 따른 법적 쟁점을 분석했다. 정영진 인하대 법학전문대학원 교수가 좌장을... ",
+        "link": "https://www.gosiweek.com/article/1065596683856678",
+        "pubDate": "Fri, 04 Dec 2026 16:08:00 +0900",
+        "similar_count": 0,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "美 AI업계는 \"손해배상 노다지\"… 저작권·성범죄 무시했다가 줄소송 당...",
+        "description": "전국적으로 광범위한 원고 모집 활동을 펼치고 있어 앞으로 더 많은 소송이 제기될 것\"이라고 폴리티코에 밝혔다. 페이스북 운영사 메타에 제기된 저작권 침해 소송도 내년부터 재판이 속도를 낼 가능성이 높다.",
+        "link": "https://n.news.naver.com/mnews/article/469/0000969569?sid=104",
+        "pubDate": "Fri, 04 Dec 2026 16:06:00 +0900",
+        "similar_count": 0,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "단돈 몇 만원으로 10여년 노력 가로챘다…‘AI 부정행위’ 처벌은",
+        "description": "저작권법 위반이 될 수도 있다. 대법원은 출제위원이 남의 것을 베끼지 않고 출제한 입시문제의 질문과... 형사소송법 제249조 제1항 제4호(장기 10년 미만의 징역 또는 금고에 해당하는 범죄)에 따라 공소시효는 7년이다.... ",
+        "link": "https://n.news.naver.com/mnews/article/662/0000110000?sid=102",
+        "pubDate": "Fri, 04 Dec 2026 16:01:00 +0900",
+        "similar_count": 0,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "AI 학습용 책 대량 스캔에 국제 논의 제안…문체부, WIPO 회의서 공동 대...",
+        "description": "문체부는 회의의 국가 발언에서 개발사가 학습 데이터를 확보하려고 책을 대량으로 스캔할 경우 창작자의 권리가 침해될 수 있다고 지적했다. 생성형 인공지능과 관련한 저작권 문제는 여러 나라에서 동시에 일어나므로... ",
+        "link": "https://www.jemin.com/news/articleView.html?idxno=849869",
+        "pubDate": "Fri, 04 Dec 2026 15:28:00 +0900",
+        "similar_count": 1,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "‘소송’ 대신 ‘원칙’으로, 일본이 꺼내든 생성형 AI 프린시플 코드[...",
+        "description": "2025년 8월 요미우리신문에 이어 니혼게이자이신문과 아사히신문은 기사를 무단 복제해 답변을 생성한다며 미국 AI 검색 서비스 퍼플렉시티를 상대로 저작권 침해 등을 이유로 소송을 제기했다. 크롤링(자동... ",
+        "link": "https://n.news.naver.com/mnews/article/050/0000114159?sid=101",
+        "pubDate": "Fri, 04 Dec 2026 15:05:00 +0900",
+        "similar_count": 0,
+        "content_check": "본문검토완료",
+        "is_copyright_topic": true,
+        "keyword_mentions": 12
+    },
+    {
+        "title": "[법무법인 비트 TIP] 성명표시권 침해, 판례로 알아보는 저작자 이름 표...",
+        "description": "법무법인 비트 TIP(Technology, Intellectual Property)팀은 성명표시권과 관련한 분쟁이 발생한 경우 구체적인 저작물의 이용 경위와 관련 판례를 토대로 침해 여부 및 법적 대응 방안을 검토합니다. 한국저작권위원회 위원장을... ",
+        "link": "https://platum.kr/archives/300287",
+        "pubDate": "Fri, 04 Dec 2026 15:04:00 +0900",
+        "similar_count": 0,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "AI 가수 음방 1위→유준상·송승환 탄원서 철회→양홍원 몸싸움[이슈위...",
+        "description": "다만 AI 기술의 빠른 발전에 따라 국내외 음악계와 한국음악저작권협회 등에서도 관련 논의와 제도 정비가... 자기결정권을 침해한 사건으로 비난 가능성이 크다\"고 지적했다. 이어 남경주의 태도가 미온적이며 자신의... ",
+        "link": "http://www.celuvmedia.com/article.php?aid=1796356705532054006",
+        "pubDate": "Fri, 04 Dec 2026 14:16:00 +0900",
+        "similar_count": 0,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "문체부, 194개 회원국 대상 공정이용 안내서·학습데이터 거래DB 등 선도...",
+        "description": "침해임을 WIPO 사무국과 각국 대표단에 환기시키며, 국경을 넘는 공동 대응 체계 마련의 시급성을 역설했다. 이와 함께 미국, 독일, 일본 등 AI 선도국들과 연쇄 양자 회담을 갖고 생성형 AI가 촉발한 다각적인 저작권... ",
+        "link": "http://www.ttlnews.com/news/articleView.html?idxno=3169493",
+        "pubDate": "Fri, 04 Dec 2026 14:14:00 +0900",
+        "similar_count": 0,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "GTA 6 PC 이식 프로젝트 중단…개발자, 클로드 AI 취약점 악용 의혹",
+        "description": "즉, GTA 6의 저작권 문제로 락스타와 분쟁을 벌인 것이 아니라 클로드 AI 사용 과정에서 발생한 문제라는 설명이다. 한편 GTA 6의 비공식 PC 이식 프로젝트들은 기술적·경제적 어려움도 겪고 있다. 경쟁 프로젝트인... ",
+        "link": "https://kbench.com/?q=node/283908",
+        "pubDate": "Fri, 04 Dec 2026 14:04:00 +0900",
+        "similar_count": 0,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "AI 노래 지상파 음악방송 첫 1위…창작자ㆍ 업계 변화 예고",
+        "description": "AI가 생성한 음악이 기존 곡의 독창적인 멜로디와 유사할 경우 저작권 침해 문제도 발생할 수 있다. 일반적인 음악 장르나 스타일 자체는 통상 저작권 보호 대상이 아니지만 특정 저작물의 창작적 표현을 침해하면 법적... ",
+        "link": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89584",
+        "pubDate": "Fri, 04 Dec 2026 14:00:00 +0900",
+        "similar_count": 0,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "[KBS 열린토론] “한동훈, 이준석, 조국…누가 먼저 돌아갈까?”",
+        "description": "인터뷰 자료의 저작권은 KBS라디오에 있으며 전문 게재나 인터뷰 인용 보도 시, ‘KBS 열린토론'과 같이 정확한... 권리 침해의 긴급성 그런 부분 때문에 이런 얘기가 나왔나, 라고 얘기하는 분들도 있는 것 같아요. 그러니까... ",
+        "link": "https://n.news.naver.com/mnews/article/056/0012306990?sid=100",
+        "pubDate": "Fri, 04 Dec 2026 13:47:00 +0900",
+        "similar_count": 0,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "[아카데믹 인사이트] 콘텐츠 제작 프리랜서, 'AI로 일은 빠르지만, 직업...",
+        "description": "이어 ▲저작권·초상권 침해(21.8%), ▲결과물의 정확도·신뢰성 부족(20.5%) 순이었다. 반면 비활용집단에서는 ▲저작권·초상권 침해(24.4%)가 가장 큰 우려 요인으로 나타났으며, ▲생성형 AI 도입 비용 부담(21.6... ",
+        "link": "https://www.banronbodo.com/news/articleView.html?idxno=33393",
+        "pubDate": "Fri, 04 Dec 2026 13:06:00 +0900",
+        "similar_count": 0,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "민관, 세계 인공지능 저작권 논의 선도",
+        "description": "아울러 문체부는 이번 회의에서 국가 발언을 통해 인공지능 개발사들이 학습데이터를 확보하고자 도서를 대량 구매·스캔하고 폐기하는 행위가 저작권자의 권리를 침해함을 상기시키고 저작자와 출판업계를 보호하기... ",
+        "link": "https://www.naeil.com/news/read/611146?ref=naver",
+        "pubDate": "Fri, 04 Dec 2026 13:02:00 +0900",
+        "similar_count": 0,
+        "content_check": "본문검토완료",
+        "is_copyright_topic": true,
+        "keyword_mentions": 17
+    },
+    {
+        "title": "[수원지법 핀결] 사진작가로 활동하던 원고가 피고를 상대로 원고가 촬...",
+        "description": "저작인격권 침해에 해당한다고 주장하며 손해배상청구를 한 사안이다. 법원의 판단은 기사의 사진도 저작권에 해당하고, 피고가 기사를 인용하는 과정에서 원고의 사진을 원고의 허락 없이 캡처하여 사용하는 것은... ",
+        "link": "https://www.lawissue.co.kr/view.php?ud=202612041043377962b50722e900_12",
+        "pubDate": "Fri, 04 Dec 2026 12:24:00 +0900",
+        "similar_count": 0,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "AI 뉴스 학습 저작권 쟁점은…7일 국회·언론학회 세미나",
+        "description": "국내에서는 KBS·MBC·SBS 등 지상파 3사가 네이버를 상대로 제기한 AI 뉴스 학습 관련 저작권 침해 소송이 진행 중이다. 지난 1일 최종 변론이 마무리됐으며 1심 선고는 내년 2월 4일로 예정됐다. 지상파 3사는 방송사별... ",
+        "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720598",
+        "pubDate": "Fri, 04 Dec 2026 11:52:00 +0900",
+        "similar_count": 1,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "AI가 읽지 못하는 글꼴 등장…작가들, 인공지능 무단 학습에 반격",
+        "description": "이번 기술 개발에는 AI의 저작권 침해를 우려하는 호주 창작자들의 목소리가 반영됐다. 호주작가협회가 소개한 조사에서는 호주 작가의 98% 이상이 AI 기업이 자신의 작품을 이용하기 전에 허락을 받아야 한다고... ",
+        "link": "https://www.abcn.kr/news/articleView.html?idxno=95411",
+        "pubDate": "Fri, 04 Dec 2026 11:14:00 +0900",
+        "similar_count": 0,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "외형 커진 사이버 보험 '착시효과'⋯보험사·기업, 보장 수요 '엇박자'",
+        "description": "현재 국내 사이버 보험의 상품 종류는 크게 △전자금융거래 배상책임보험(의무보험) △개인정보보호 배상책임보험(의무보험) △인터넷 관련 행위(시스템 장애·웹사이트 접속 방해·저작권 침해·기업 기밀 유출 등)... ",
+        "link": "https://n.news.naver.com/mnews/article/031/0001081175?sid=101",
+        "pubDate": "Fri, 04 Dec 2026 10:51:00 +0900",
+        "similar_count": 0,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "[보도문] ([단독] 허경영 또 고소당해…‘수감 중’ 콘텐츠 용역계약 사...",
+        "description": "책자의 저작권 귀속에 관한 분쟁이 있었다는 점 등에 비추어 보면, 허경영 대표가 ㄱ씨에게 책자 제작을 승인하였다고 단정하기 어렵고, 허경영 대표에게 편취의 범의가 있었다고 보기 어렵다.’는 이유로 혐의 없음... ",
+        "link": "https://n.news.naver.com/mnews/article/028/0002835374?sid=102",
+        "pubDate": "Fri, 04 Dec 2026 10:14:00 +0900",
+        "similar_count": 0,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
+        "title": "AI 시대 뉴스 콘텐츠의 가치는…언론·빅테크 상생 해법 찾는다",
+        "description": "생성형 인공지능(AI)의 뉴스 콘텐츠 학습을 둘러싼 저작권 문제와 언론사·빅테크 기업 간 상생 방안을... 청구 소송의 1심 변론이 이달 1일 마무리됐다. 뉴스 콘텐츠의 저작물성과 제휴 약관의 적용 범위 등이 주요... ",
+        "link": "https://n.news.naver.com/mnews/article/421/0009326636?sid=105",
+        "pubDate": "Fri, 04 Dec 2026 09:21:00 +0900",
         "similar_count": 0,
         "content_check": "검토불필요",
         "is_copyright_topic": true,
@@ -41,7 +321,7 @@
     },
     {
         "title": "[오늘의 주요일정·4일] 윤석열 김용현 여인형 '일반이적죄' 2심 선고",
-        "description": "저작물의 저작권 인정 기준과 입법 과제(의원회관 제3간담회의실) 14:00 장철민 의원실 등, 공공기관 자회사 통합의 쟁점과 대안(의원회관 제2세미나실) 14:00 서영석 의원실 등, 당뇨병 혁신신약의 접근성 강화를... ",
+        "description": "통상임금 소송 1심 선고(09:35 서울중앙지법 동관 562호) ▲ 김건희 '통일교 국민의힘 집단가입' 혐의 1심... 저작물의 저작권 인정 기준과 입법 과제(의원회관 제3간담회의실) 14:00 장철민 의원실 등, 공공기관... ",
         "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248179",
         "pubDate": "Fri, 04 Dec 2026 07:04:00 +0900",
         "similar_count": 0,
@@ -50,161 +330,11 @@
         "keyword_mentions": null
     },
     {
-        "title": "‘50억엔 물려받는데 세금만 31억엔?’... 히가시노 게이고 상속세 논란",
-        "description": "ㆍ저작권 물납 불가로 현금 마련 부담 ㆍ한국도 자산 급매 방지 유동성 필요 “작품이 팔릴 때마다 소득세를... 일본 국세청에 따르면, 저작권은 과거 3년간의 평균 인세 수입 등을 바탕으로 평가한다. 향후 인세가 얼마나... ",
-        "link": "https://n.news.naver.com/mnews/article/023/0004013430?sid=101",
-        "pubDate": "Fri, 04 Dec 2026 06:37:00 +0900",
-        "similar_count": 0,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "[스포츠&amp;라이프] 야구·축구, 이제는 '크리에이티브'하게 즐긴다",
-        "description": "그리고 저작권 요소도 차이가 있다. 제우준 작가는 \"축구의 경우 유니폼을 그리거나 경기 장면을 그대로 반영할 경우 K리그 차원에서 지적재산권과 관련해 삭제 요청이 들어오는 경우가 있다\"고 말하기도 했다. 유승민... ",
-        "link": "https://m.sports.naver.com/general/article/088/0001043972",
-        "pubDate": "Fri, 04 Dec 2026 06:31:00 +0900",
-        "similar_count": 0,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "﻿AI 몸집의 양극단… 아마존 '에르고', 바이두의 '붓' ﻿[정원훈의 AI 트...",
-        "description": "다만 저작권이 있는 그림을 SVG로 바꾼다고 원작의 권리가 사라지지는 않는다는 점은 기억해야 합니다. 3위: thinkingmachines/Inkling-2-Mini | Image-Text-to-Text \"한 주 만에 '모델 3위, 스페이스 1위'를 낳았다…노트북 모델의... ",
-        "link": "https://it.chosun.com/news/articleView.html?idxno=3000000002593",
-        "pubDate": "Fri, 04 Dec 2026 06:00:00 +0900",
-        "similar_count": 0,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "소니, PS5 탈옥 방지 위한 보안 업데이트 연달아 진행했다",
-        "description": "탈옥은 제조사의 승인을 받지 않은 프로그램이 기기에서 작동하도록 보안을 뚫는 행위이며, 저작권 침해 게임을 구동하는 데 쓰일 수 있다. 과거 기기의 허점을 제보하여 상금을 받았던 인물 역시 탈옥을 시도하려는... ",
-        "link": "https://n.news.naver.com/mnews/article/356/0000088581?sid=105",
-        "pubDate": "Fri, 04 Dec 2026 05:39:00 +0900",
-        "similar_count": 0,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "[오늘의 국회일정] 국회의장·상임위·세미나·기자회견·주요 정당 - 12...",
-        "description": "저작물의 저작권 인정 기준과 입법 과제 / 의원회관 제3간담회의실 14:00 장철민 의원실 등, 공공기관 자회사 통합의 쟁점과 대안 / 의원회관 제2세미나실 14:00 서영석 의원실 등, 당뇨병 혁신신약의 접근성 강화를... ",
-        "link": "https://www.newspim.com/news/view/20261203001383",
-        "pubDate": "Fri, 04 Dec 2026 05:00:00 +0900",
-        "similar_count": 0,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "AI가 만든 액션 장면, 배우 출연료 더 줘야 하나",
-        "description": "음악이나 출판 분야에서 AI 생성물의 저작권을 어디까지, 어떻게 인정할 것인지가 핵심 쟁점이라면, AI... 이철우 변호사(문화 법률사무소)는 시대신문에 \"제작사가 드라마 저작권을 갖고 있어도 배우의 얼굴을 다른... ",
-        "link": "https://n.news.naver.com/mnews/article/417/0001166687?sid=102",
-        "pubDate": "Fri, 04 Dec 2026 04:00:00 +0900",
-        "similar_count": 0,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "퍼리조아단이여 AGF2026으로... 게임에서 보는 퍼리 캐릭터 몰아보기",
-        "description": "※ 본 콘텐츠의 저작권 및 사실관계 확인 책임은 기고 당사자에게 있으며, 본지 편집 방향과 다를 수 있습니다. 편집 [배향훈 기자 tesse@chosun.com ] [gamechosun.co.kr] 글 [엉클덕 ] [duckhub.co.kr]",
-        "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228265",
-        "pubDate": "Fri, 04 Dec 2026 03:48:00 +0900",
-        "similar_count": 0,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "“AI로 영화 만든다고, 스필버그가 많아지는 건 아니다”",
-        "description": "결과물은 누구의 것인가 엔터테인먼트 산업에서 AI가 확산되는 과정의 주요 걸림돌은 저작권과 지식재산권(IP), 그리고 기술기업에 대한 창작자의 불신이다. 카우치 공동창업자는 할리우드가 대형 프랜차이즈와... ",
-        "link": "https://byline.network/?p=9004111222630530",
-        "pubDate": "Fri, 04 Dec 2026 01:58:00 +0900",
-        "similar_count": 0,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "[AGF 2026] 귀멸의 칼날부터 마마마까지… 애니팬이라면 꼭 둘러볼 부스...",
-        "description": "※ 본 콘텐츠의 저작권 및 사실관계 확인 책임은 기고 당사자에게 있으며, 본지 편집 방향과 다를 수 있습니다. 편집 [배향훈 기자 tesse@chosun.com ] [gamechosun.co.kr] 글 [엉클덕 ] [duckhub.co.kr]",
-        "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228305",
-        "pubDate": "Fri, 04 Dec 2026 00:18:00 +0900",
-        "similar_count": 0,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
         "title": "Suno, 저작권 만료 캐럴 40곡 리믹스 허용…‘징글벨’을 트로피컬 하우...",
-        "description": "AI 음악 생성 서비스 Suno가 저작권이 만료된 크리스마스 캐럴을 AI로 고쳐 쓸 수 있는 리믹스 도구를... 도메인(저작권 보호 기간이 끝나 누구나 쓸 수 있는 저작물) 40곡이다.사용자는 곡을 다른 장르로 커버하거나... ",
+        "description": "Suno는 v6 공개 때 리믹스 제품이 로드맵에 있다고 처음 밝혔다.반면 유니버설 뮤직 그룹과 소니 뮤직은 저작권 침해를 주장하며 Suno를 상대로 소송을 낸 상태다. 유니버설과 소니는 각각 별도 소송을 제기했다. 엘비스... ",
         "link": "https://www.wikitree.co.kr/articles/1180250",
         "pubDate": "Fri, 04 Dec 2026 00:10:00 +0900",
         "similar_count": 0,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "[알림] 뉴스1 콘텐츠 저작권 고지",
-        "description": "뉴스1이 제공하는 기사, 사진, 삽화, 그래픽, 영상 등 모든 콘텐츠는 저작권법을 포함한 관계법의 보호를 받습니다. 뉴스1 콘텐츠를 인공지능(AI) 학습용 데이터로 사용하는 것을 포함하여, 사전허가없이 무단... ",
-        "link": "https://n.news.naver.com/mnews/article/421/0009326222?sid=102",
-        "pubDate": "Fri, 04 Dec 2026 00:00:00 +0900",
-        "similar_count": 1,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "[삶과 문화] 나의 첫 번째 독자",
-        "description": "언제부턴가 나는 책에 표기된 마케팅과 브랜딩, 미디어콘텐츠, 저작권, 제작에 참여한 사람들, 디자이너, 편집자 이름을 유심히 본다. 저자 혼자 책 내는 게 아니다. 특히 편집자는 저자와 긴밀하며 수평적 관계에서 도움을... ",
-        "link": "https://n.news.naver.com/mnews/article/022/0004180349?sid=110",
-        "pubDate": "Thu, 03 Dec 2026 23:11:00 +0900",
-        "similar_count": 0,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "“저 누나 좋아요” 코엑스서 공개고백…불법웹툰 판치면 제2의 김재원...",
-        "description": "남도형 역시 웹툰 작가들이 저작권 침해 문제로 막대한 피해를 입었다며 정당한 방식으로 작품을 감상해야 차세대 명작이 탄생할 수 있다고 강조했다. 남도형은 “지난해 콘텐츠 불법 유통 사이트에 올라온 게시물이... ",
-        "link": "https://n.news.naver.com/mnews/article/009/0005773156?sid=105",
-        "pubDate": "Thu, 03 Dec 2026 19:52:00 +0900",
-        "similar_count": 0,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "AI가 만든 노래가 음악방송 1위까지... 저작권두고 '갑론을박'",
-        "description": "AI가 기존 창작물을 학습해 음악을 생성한다는 점에서 저작권 침해 가능성을 우려하는 목소리도 나온다. AI 음악의 저작권 인정 여부뿐 아니라 학습 데이터의 이용 범위와 권리 보호 문제도 주요 쟁점으로 떠오르고... ",
-        "link": "https://www.ggilbo.com/news/articleView.html?idxno=1196315",
-        "pubDate": "Thu, 03 Dec 2026 19:00:00 +0900",
-        "similar_count": 0,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "'KTX 낙상 사고' 논란 이후 자취 감췄던 박위… 4개월 만에 전해진 뜻밖...",
-        "description": "당시 사고를 정리한 유튜브 콘텐츠에 저작권 침해 신고가 접수됐다는 주장이 나오면서다. 이런 가운데 박위의 아내인 그룹 시크릿 출신 송지은은 44일 만에 방송 활동을 재개했다.송지은·박위 부부 자료사진.... ",
-        "link": "https://www.wikitree.co.kr/articles/1180204",
-        "pubDate": "Thu, 03 Dec 2026 18:00:00 +0900",
-        "similar_count": 1,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "'KTX 논란' 박위, 조용한 줄 알았는데…유튜버 \"저작권 신고당했다\" 폭로",
-        "description": "다만 박위가 직접 신고에 나섰는지, 실제 저작권 침해가 있었는지 등 구체적인 경위는 확인되지 않았다. 앞서 박위는 지난 8월 KTX에서 하차하던 중 자신을 돕던 사회복무요원의 발에 휠체어 바퀴가 걸려 넘어지는... ",
-        "link": "https://m.entertain.naver.com/article/117/0004130298",
-        "pubDate": "Thu, 03 Dec 2026 17:57:00 +0900",
-        "similar_count": 1,
         "content_check": "검토불필요",
         "is_copyright_topic": true,
         "keyword_mentions": null
@@ -224,16 +354,6 @@
         "description": "불법 유통으로 인한 판매 손실에 단속과 법적 대응 비용까지 떠안아야 했습니다. 그리고 20여 년이 지난... 이런 사태가 이어지자 닌텐도 등은 깃허브에 저작권 관련 요청을 진행한 것으로 알려졌습니다. 이 덕분일지는... ",
         "link": "https://game.donga.com/125423/",
         "pubDate": "Thu, 03 Dec 2026 17:24:00 +0900",
-        "similar_count": 0,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "대거 유통된 치이카와 ‘중국산 짝퉁’…전량 폐기에 짝퉁 감별사도",
-        "description": "김경숙 상명대 교수는 “저작권은 별도 등록이 필요없는 권리이므로, 해외 캐릭터의 국내 유통은 국내 저작권법 위반이 적용된다”며 “(모조품 유통은) 저작권·상표권 침해 소지가 큰 사안”이라고 말했다.",
-        "link": "https://n.news.naver.com/mnews/article/005/0001889113?sid=102",
-        "pubDate": "Thu, 03 Dec 2026 17:07:00 +0900",
         "similar_count": 0,
         "content_check": "검토불필요",
         "is_copyright_topic": true,
@@ -260,40 +380,10 @@
         "keyword_mentions": null
     },
     {
-        "title": "[AI플레이] 엠게임, AI 활용 넓히지만…사업 성과 '안갯속'",
-        "description": "회사가 밝힌 주요 걸림돌에는 저작권 침해나 선정성·폭력성 등 법적·윤리적 문제가 포함될 가능성이 언급됐다. 제작자 보상과 관련해서는 국내 법규상 게임 내 보상의 현금화 등에 제약이 있다는 점을 들었다. 엠게임... ",
-        "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7197085",
-        "pubDate": "Thu, 03 Dec 2026 16:16:00 +0900",
-        "similar_count": 0,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "\"아픈 아이 해열제 물었더니 중복 투여 안내\"…AI의 위험한 친절",
-        "description": "불법범죄 방조(16.2%), 혐오·차별·편향성(7.4%), 저작권 침해(4.3%), 개인정보 침해(3.7%), 아동·청소년 보호(2.7%) 등이 뒤를 이었다. 성범죄·성희롱, 자살·자해, 폭력, 명예훼손 등을 포함한 기타 유형의 비중은 14.9%였다.... ",
-        "link": "https://n.news.naver.com/mnews/article/003/0014362319?sid=105",
-        "pubDate": "Thu, 03 Dec 2026 15:51:00 +0900",
-        "similar_count": 0,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
         "title": "GTA 6 유출 빌드 PC에서 실행한다…불법 PC 버전 147GB로 압축 배포",
         "description": "테이크투 인터랙티브는 비공식 PC 이식 프로젝트에 대한 단속을 강화하고 있다. 12월 1일 깃허브에 저작권 침해 신고 11건을 제출해 관련 프로젝트와 파생 저장소 약 7900개를 삭제했다. 여기에는 PC 이식 작업의... ",
         "link": "https://kbench.com/?q=node/283878",
         "pubDate": "Thu, 03 Dec 2026 15:42:00 +0900",
-        "similar_count": 0,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "[단독] \"저작권 침해 확인해달라\"…악성코드 품은 크래프톤 사칭 이메일...",
-        "description": "크래프톤이 보낸 것처럼 꾸민 가짜 '저작권 침해 통지' 이메일이 유포되고 있다. 한국어로 작성된 이 메일은 '게임 이미지 등을 무단으로 사용했는지 확인해 달라'며 구글 드라이브 링크를 보낸다. 링크에서 내려받은... ",
-        "link": "https://www.kpinews.kr/newsView/1065592711747194",
-        "pubDate": "Thu, 03 Dec 2026 15:35:00 +0900",
         "similar_count": 0,
         "content_check": "검토불필요",
         "is_copyright_topic": true,
@@ -320,51 +410,11 @@
         "keyword_mentions": null
     },
     {
-        "title": "영국 의회, 스마트 안경 사용 금지...AI 웨어러블 규제 잇따라",
-        "description": "잉글랜드와 웨일스 법원은 법정 내 메타 스마트 안경 사용을 금지했으며, 영화관들도 불법 촬영과 저작권 침해를 막기 위해 사용을 제한하고 있다. 최근 미국에서도 기업들이 기밀 유출과 사생활 침해를 이유로 직장 내... ",
-        "link": "https://www.aitimes.com/news/articleView.html?idxno=218068",
-        "pubDate": "Thu, 03 Dec 2026 14:44:00 +0900",
-        "similar_count": 0,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "법무법인(유) 세종, 'AI 시대, 기업법과 규제법의 이슈와 과제' 세미나 ...",
-        "description": "개인정보보호법, 저작권법, 표시광고법 등 기존 법령이 중첩적으로 적용될 수 있음을 설명하고, 기업의 AI 활용 단계별 컴플라이언스 방안을 제시했다. 특히 \"AI를 활용하더라도 기존 법질서와 타인의 이익을 침해하지... ",
-        "link": "https://www.intn.co.kr/news/articleView.html?idxno=3000717",
-        "pubDate": "Thu, 03 Dec 2026 14:38:00 +0900",
-        "similar_count": 2,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
         "title": "영화 '오디세이' 오늘부터 안방 상륙하는데...웃을 수 없는 이유",
         "description": "한편 대작 영화의 안방극장 출시가 이어지는 가운데 불법 웹툰 및 OTT 스트리밍 사이트를 통한 저작권 침해... 정부 단속을 피해 주소를 옮겨가며 불법 운영을 지속하고 있다. 그럼에도 구글 등 해외 주요 검색... ",
         "link": "https://www.gukjenews.com/news/articleView.html?idxno=3771278",
         "pubDate": "Thu, 03 Dec 2026 13:26:00 +0900",
         "similar_count": 0,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "♥송지은은 44일 만 MC 복귀했는데…박위, KTX 논란 영상 '저작권 신고'...",
-        "description": "자신의 논란을 다룬 유튜브 영상에 저작권 침해 신고를 했다는 주장이 제기된 가운데, 아내 송지은은 44일 만에 방송에 복귀했다. 최근 유튜브 채널 '이슈라이크' 측은 쇼츠 영상을 통해 박위로 인해 자신이 게재한... ",
-        "link": "https://m.entertain.naver.com/article/311/0002086469",
-        "pubDate": "Thu, 03 Dec 2026 12:33:00 +0900",
-        "similar_count": 1,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "리디, AI로 불법 콘텐츠 모니터링 12배 확대…‘대한민국 저작권 보호 대...",
-        "description": "이를 통해 구글에 접수하는 저작권 침해 신고를 보다 신속하게 처리할 수 있는 기반을 확보했다. 리디가 현재까지 삭제 조치한 불법 콘텐츠는 누적 1억2600만건에 달한다. 회사 측은 이러한 활동을 통한 잠재적 피해... ",
-        "link": "https://www.venturesquare.net/1133836/",
-        "pubDate": "Thu, 03 Dec 2026 12:18:00 +0900",
-        "similar_count": 2,
         "content_check": "검토불필요",
         "is_copyright_topic": true,
         "keyword_mentions": null
@@ -450,6 +500,16 @@
         "keyword_mentions": null
     },
     {
+        "title": "[TOP이슈] 박위, KTX 논란 후 근황이 저작권 신고?",
+        "description": "유튜브는 저작권 소유 여부를 직접 결정하거나 소유권 분쟁을 중재하지 않는다. 현재까지 '이슈라이크' 측이 게재했던 영상에 사용된 사진의 구체적인 출처와 저작권 소유자, 실제 삭제 요청서에 기재된 사유, 반론 통지... ",
+        "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291712",
+        "pubDate": "Wed, 02 Dec 2026 22:30:00 +0900",
+        "similar_count": 0,
+        "content_check": "검토불필요",
+        "is_copyright_topic": true,
+        "keyword_mentions": null
+    },
+    {
         "title": "스포츠 중계 미끼로 회원 모집...사이버 도박장 줄줄이 적발",
         "description": "특별단속 결과, 도박사이트 운영 조직과 홍보를 목적으로 저작권 침해 사이트를 운영한 일당 등 180여 명이 경찰에 붙잡혔고, 이 가운데 26명이 구속됐습니다. 이들은 불법 사이트 곳곳에 도박 광고를 노출하고 스포츠... ",
         "link": "https://n.news.naver.com/mnews/article/052/0002441450?sid=102",
@@ -470,28 +530,8 @@
         "keyword_mentions": null
     },
     {
-        "title": "윤수일 ‘아파트’ 역주행에도 덕 못 보는 이유?",
-        "description": "윤 씨 측은 \"저작권 가치를 제대로 평가받지 못한 상황이라 소송을 진행 중\"이라고 밝혔지만 빚을 지게 된 경위는 밝히길 거부했습니다. 채널A 뉴스 송진섭입니다. 영상편집: 김지향",
-        "link": "https://n.news.naver.com/mnews/article/449/0000369445?sid=103",
-        "pubDate": "Wed, 02 Dec 2026 20:03:00 +0900",
-        "similar_count": 2,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "로제 덕에 역주행했는데…윤수일 ‘아파트’ 저작재산권 채권자에게",
-        "description": "저작권 등록부상 저작자는 여전히 윤수일로 기재돼 있다. 윤수일 측은 이번 저작재산권 이전에 불복해 법적 대응을 진행하고 있다. 윤수일의 법률대리인은 저작재산권이 이전되는 과정에 부당한 부분이 있어 소송을... ",
-        "link": "https://n.news.naver.com/mnews/article/022/0004179965?sid=102",
-        "pubDate": "Wed, 02 Dec 2026 19:56:00 +0900",
-        "similar_count": 1,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
         "title": "김병현 LKB평산 대표 “로펌 경쟁력은 실력…송무 넘어 자문 확대”[202...",
-        "description": "김 대표는 2027년 수사 대응과 노동 분쟁, 집단소송 및 주주 분쟁 시장이 확대될 것으로 전망했다. AI와 K컬처의 저작권 문제, 방산·조선 수출에 따른 국제 분쟁도 주목할 분야로 꼽았다. LKB평산은 강점인 송무를 기반으로... ",
+        "description": "해외 분쟁과 가상자산, AI·콘텐츠 저작권 관련 사건이 늘었다. 특히 노란봉투법 시행으로 원청의 사용자성을 둘러싼 법률적 불확실성이 커졌다. 여러 법률 분야가 복합적으로 얽히면서 로펌 내부의 협업 역량도... ",
         "link": "https://n.news.naver.com/mnews/article/050/0000114078?sid=101",
         "pubDate": "Wed, 02 Dec 2026 17:25:00 +0900",
         "similar_count": 0,
@@ -510,18 +550,8 @@
         "keyword_mentions": null
     },
     {
-        "title": "금강 스님 \"종범 스님 명예총장으로 모시고 싶다\"",
-        "description": "재정에서는 안암동 개운사의 오랜 채무를 청산해 학교 운영을 뒷받침하는 사찰로서의 여건을 개선했고, 연화어린이집과 산학협력단 관련 소송, 가산불교문화원 저작권 문제 등 쌓여 있던 현안을 원만히 풀었다.... ",
-        "link": "https://www.beopbo.com/news/articleView.html?idxno=339388",
-        "pubDate": "Wed, 02 Dec 2026 16:34:00 +0900",
-        "similar_count": 0,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
         "title": "다비드상 '거기' 아래에서 올려다본 죄?…'성기 크기' 농담했다고 넷플...",
-        "description": "묘사했다며 소송을 제기했다. 이탈리아 문화유산법은 국가 소유 예술작품의 이미지를 복제할 때 사용료를... 앞서 2023년에도 피렌체 법원은 다비드상의 저작권 보호 기간이 만료됐음에도 미술관 측이 이미지의 무단... ",
+        "description": "법적 분쟁의 시작은 영화 제작이 진행 중이던 2018년으로 거슬러 올라간다. 당시 제작진은 다비드상이... 앞서 2023년에도 피렌체 법원은 다비드상의 저작권 보호 기간이 만료됐음에도 미술관 측이 이미지의 무단 상업적... ",
         "link": "https://n.news.naver.com/mnews/article/030/0003492565?sid=104",
         "pubDate": "Wed, 02 Dec 2026 16:26:00 +0900",
         "similar_count": 0,
@@ -534,16 +564,6 @@
         "description": "다른 형태의 문화 콘텐츠에 대한 접근을 보장하기 위해 저작권 예외를 더 넓힐 필요가 있다고 보십니까? 12. 시설수용, 분리, 강제치료, 절멸, 그리고 이러한 일들이 무력분쟁이나 폭력 사태 중에... ",
         "link": "https://www.beminor.com/news/articleView.html?idxno=30815",
         "pubDate": "Wed, 02 Dec 2026 16:24:00 +0900",
-        "similar_count": 0,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "예산 4.1조 늘린 여야, 162조 기금은 그대로",
-        "description": "확정판결 0건 앞에 펼친 현수막 12·3 비상계엄 2년을 하루 앞둔 2일, 참여연대·민변·민주노총 등이... 인용한 글 등의 저작권은 각 매체와 작성자에게 있습니다. 굵은 글씨의 제목을 누르면 원문으로 이동합니다.... ",
-        "link": "https://newscham.net/130251/",
-        "pubDate": "Wed, 02 Dec 2026 16:20:00 +0900",
         "similar_count": 0,
         "content_check": "검토불필요",
         "is_copyright_topic": true,
@@ -565,16 +585,6 @@
         "link": "https://n.news.naver.com/mnews/article/028/0002835010?sid=102",
         "pubDate": "Wed, 02 Dec 2026 15:02:00 +0900",
         "similar_count": 3,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "태국서 유죄 이끈 K-게임 저작권 공조 작전",
-        "description": "공공뉴스=김소영 기자 국산 온라인 게임의 불법 사설서버를 운영한 태국인 2명이 현지 법원에서 저작권 침해 혐의로 유죄 판결을 받았다. 국내 게임사가 현지에서 겪은 저작권 침해 피해에 대해 한국저작권보호원(보호원)... ",
-        "link": "http://www.00news.co.kr/news/articleView.html?idxno=108540",
-        "pubDate": "Wed, 02 Dec 2026 14:12:00 +0900",
-        "similar_count": 0,
         "content_check": "검토불필요",
         "is_copyright_topic": true,
         "keyword_mentions": null
@@ -630,26 +640,6 @@
         "keyword_mentions": null
     },
     {
-        "title": "카카오엔터, '대한민국 저작권 보호 대상' 장관·원장표창 동시 수상",
-        "description": "축적한 단속 데이터와 대응 노하우가 창작 생태계의 권리 보호 기반을 다지는 실질적 토대로 자리 잡고 있다. 한편 카카오엔터테인먼트는 저작권해외진흥협회(COA) 회장사이자 웹툰불법유통대응협의체(웹대협)... ",
-        "link": "https://www.nc.press/news/articleView.html?idxno=632426",
-        "pubDate": "Wed, 02 Dec 2026 11:37:00 +0900",
-        "similar_count": 1,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "\"'1분 막장' 중국 AI 숏드라마의 공습… 규제·심의 사각지대 놓인 국내...",
-        "description": "특별 단속을 실시한다 이렇게 밝혔는데요. 그렇지만 다음 달까지만 한다고 과연 다 관리가 될 것인지 이런 부분에 있어서 좀 의구심이 듭니다. ◆ 박주언 : 저작권 문제가 있을 것 같아요. 이건 어떤가요? ◇ 김헌식 : 네... ",
-        "link": "https://news.ifm.kr/news/articleView.html?idxno=486138",
-        "pubDate": "Wed, 02 Dec 2026 11:22:00 +0900",
-        "similar_count": 0,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
         "title": "미호요, 비공식 서버 싱글 플레이 버전 '원신' 소송서 승소",
         "description": "코타쿠와 오토메이션 등 해외 게임 매체들의 보도에 따르면 미호요는 지난달 30일 자사 웨이보 계정을 통해 '원신' 사설 서버의 제작 및 판매와 유포로 불거진 저작권 침해 및 부정경쟁 분쟁이 최근 마무리됐다고 밝혔다.... ",
         "link": "https://game.donga.com/125375/",
@@ -670,50 +660,10 @@
         "keyword_mentions": null
     },
     {
-        "title": "불법 웹툰 차단·영화 무단촬영 대응…저작권 보호 유공 포상",
-        "description": "신창환 공소청 특허전문자문관은 인공지능(AI) 기반 침해 분석 도구를 개발했고 차상육 경북대학교 법학전문대학원 교수는 저작권법 연구와 분쟁 조정에 참여했다. 최이태 저작권해외진흥협회 사무국장은 해외 저작권... ",
-        "link": "https://n.news.naver.com/mnews/article/014/0005612799?sid=103",
-        "pubDate": "Wed, 02 Dec 2026 08:01:00 +0900",
-        "similar_count": 0,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "\"AI시대 로스쿨 교육 목표는 산업 전반의 핵심 전략가 양성\"",
-        "description": "김 이사장은 바람직한 로스쿨 제도의 모습으로 \"음악을 전공한 법조인이 음악 저작권 분쟁을 다루고, 공학을 전공한 법조인이 인공지능(AI) 관련 법적 쟁점을 해결하는 것\"을 꼽았다. \"2009년 로스쿨 출범 이후 입학생의... ",
-        "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=230336",
-        "pubDate": "Wed, 02 Dec 2026 05:02:00 +0900",
-        "similar_count": 0,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "지상파·네이버 'AI 뉴스 학습' 저작권 소송 내년 2월 선고",
-        "description": "지상파와 네이버간 AI 학습 뉴스 저작권 분쟁. [사진: 챗GPT] KBS·MBC·SBS 등 지상파 3사가 뉴스 콘텐츠를 AI 학습에 무단으로 활용했다며 네이버를 상대로 제기한 소송의 변론이 마무리됐다. 내년 2월 4일 첫 선고가 나온다.... ",
-        "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719724",
-        "pubDate": "Tue, 01 Dec 2026 17:36:00 +0900",
-        "similar_count": 1,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "하이브, 뉴진스 '3억 스트리밍' 곡 美 저작권 소송 장기화…외주 제작·...",
-        "description": "상당한 글로벌 소비 실적을 확보한 음원이 저작권 분쟁에 휘말렸다는 점에서 이번 소송은 창작자의 권리 침해 여부뿐 아니라 해당 음원의 상업적 활용을 통해 발생한 경제적 이익의 귀속 문제와도 연결된다. 최초... ",
-        "link": "https://www.upkoreanews.kr/news/articleView.html?idxno=101491",
-        "pubDate": "Tue, 01 Dec 2026 16:53:00 +0900",
-        "similar_count": 0,
-        "content_check": "검토불필요",
-        "is_copyright_topic": true,
-        "keyword_mentions": null
-    },
-    {
-        "title": "\"덮어 씌워, 복수 가능성\"..지나, '성매매 벌금형' 10년 만에 꺼낸 '음모...",
-        "description": "그는 10년 동안의 근황부터 한국 방문기, 데뷔 비하인드, 업계 저작권 문제, 성매매 알선 혐의와 관련된... 새로운 분쟁을 만들고 싶지 않아 조심스럽다”고 밝혔다. 이와 같은 일을 겪으며 불안 장애와 우울증 약물... ",
-        "link": "https://m.entertain.naver.com/article/109/0005647509",
-        "pubDate": "Tue, 01 Dec 2026 15:50:00 +0900",
+        "title": "윤수일 근황, 히트곡 '아파트' 저작권 이전",
+        "description": "윤수일 근황, 히트곡 '아파트' 저작권 이전. 가수 윤수일의 대표곡 '아파트'가 그룹 블랙핑크 멤버 로제와... 반세기에 걸쳐 음악 활동을 이어온 윤수일이 대표곡 9곡의 저작재산권을 둘러싸고 법적 분쟁에 나선 가운데... ",
+        "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291260",
+        "pubDate": "Wed, 02 Dec 2026 10:26:00 +0900",
         "similar_count": 0,
         "content_check": "검토불필요",
         "is_copyright_topic": true,
